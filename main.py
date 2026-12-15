@@ -7,7 +7,7 @@ Writes the one line a fridge would text its owner at 3am to
 
 import os
 
-LINE = "it's 3am. you've opened me four times tonight and eaten nothing. even the pickles are judging you."
+LINE = "it's 3am. the light comes on, you stare, you leave. i am not a museum."
 
 
 def main():

@@ -8,10 +8,11 @@ Entry for the [make.fun bounty "The Fridge Texts at 3AM"](https://make.fun/bount
 
 ## The line
 
-> it's 3am. you've opened me four times tonight and eaten nothing. even the pickles are judging you.
+> it's 3am. the light comes on, you stare, you leave. i am not a museum.
 
-Dry, slightly needy, and oddly observant — the fridge keeps count, the
-pickles pass judgment, and nobody in the kitchen ate a thing.
+Dry, slightly needy, and oddly observant — the fridge watches the
+3am stare-and-leave routine and finally asserts some dignity: it is
+a fridge, not an exhibit.
 
 ## How it works
 
